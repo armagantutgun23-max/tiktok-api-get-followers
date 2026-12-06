@@ -4,10 +4,9 @@ import csv
 
 # Get your API key here: https://scraptik.com
 
-scraptik_apikey = "ENTER API KEY HERE"
-
+scraptik_apikey = "e069b16619mshab98616bba1adc7p186f10jsn969ccac70889"
 #Use Scraptik "Username to ID" under Services if you need to look it up
-user_id = "ENTER USER ID HERE"
+user_id = "7386035548538815494"
 
 fieldnames = [
     'unique_id',
